@@ -1,0 +1,14 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/api/enquiry",
+      "destination": "/api/quote"
+    },
+    {
+      "source": "/api/views",
+      "destination": "/api/views"
+    }
+  ]
+}
